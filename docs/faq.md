@@ -80,6 +80,26 @@ Points are awarded when the **issue is closed as completed**. If your PR was mer
 
 Yes. There is no limit, but do not over-commit. It is better to complete one issue well than to half-finish three.
 
+### Why is KYC required, and when should I complete it?
+
+Identity verification (KYC) is required before you can withdraw earned rewards from a Wave. You can contribute and earn points without completing KYC first, but finishing verification early in your Drips Wave profile prevents payout delays once rewards are distributed. See the [Drips Wave contributor guide](https://drips.network).
+
+### How do I set up my payout wallet?
+
+Open your Drips Wave account settings and connect a supported self-custody wallet address where you control the private keys. Double-check the network and address before requesting a withdrawal, as on-chain payouts cannot be reversed. See the [Drips Wave documentation](https://drips.network).
+
+### When do maintainers award Compliments?
+
+Maintainers have a **7-day Compliment Window** immediately after a Wave ends to award bonus points for exceptional contributions. You do not need to request a Compliment—maintainers issue them directly from their Wave dashboard before reward calculations finalize. See [`drips-wave-points.md`](./drips-wave-points.md) for details.
+
+### How does the dispute process work if there is a disagreement?
+
+First, discuss the issue politely on the relevant GitHub issue or pull request so you and the maintainer can clarify requirements or point values. If the disagreement remains unresolved on a Drips Wave rule or payout matter, reach out to [Drips Wave Support](https://drips.network) with links to the thread.
+
+### Why is phone verification needed?
+
+Phone verification helps protect the Wave reward pool against duplicate accounts and automated spam. Each contributor account must verify a unique phone number before claiming rewards, ensuring fair distribution across genuine participants. See the [Drips Wave contributor guide](https://drips.network).
+
 ---
 
 ## Maintainership
