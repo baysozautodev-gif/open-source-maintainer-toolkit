@@ -57,3 +57,18 @@ Use Compliments to:
 ## How Rewards Are Calculated
 
 At the end of a Wave, the total Reward Budget (e.g., $50,000) is distributed among all contributors based on their share of total points earned during that Wave.
+
+---
+
+## Funding Model Comparison
+
+| Model | Setup Cost | Recurring | Contributor-Facing | Best For |
+| :--- | :--- | :--- | :--- | :--- |
+| **Drips Wave** | Low (free to join; requires issue scoping and point labels) | Cycle-based waves with shared reward pools | Yes — contributors earn points per merged PR and share the wave budget | Coordinated ecosystem sprints and onboarding new contributors across scoped issues |
+| **GitHub Sponsors** | Low (built into GitHub; requires payout/tax profile setup) | Monthly recurring tiers or one-time tips | No — primarily funds individual maintainers or organizations directly | Long-term sustainability for core maintainers with an established user base |
+| **Open Collective** | Low–Medium (requires fiscal host application and transparent ledger setup) | Monthly recurring contributions and one-time donations | Partially — supports expense reimbursements and transparent community budgets | Community-governed projects needing public accounting and multi-maintainer payouts |
+| **Issue Bounties** | Low–Medium (requires escrow or platform setup such as Algora or Opire) | Per-issue funding (one-off payouts upon PR merge) | Yes — contributors claim and solve specific issues for a fixed advertised reward | High-priority bug fixes, isolated features, and well-defined deliverables |
+
+Choosing the right funding model depends on whether your project needs continuous core maintenance or targeted contributor execution. **GitHub Sponsors** and **Open Collective** excel at building predictable, recurring support for ongoing stewardship, documentation, and infrastructure costs without tying every dollar to a specific pull request. However, because they focus on maintainer-level sustainability, they rarely create immediate incentives for external developers to pick up open issues on a deadline.
+
+By contrast, **Drips Wave** and **Issue Bounties** directly reward external contributors for shipping merged code. Issue bounties work best for standalone tasks with clear fixed prices, whereas Drips Wave combines structured issue scoping, point-based complexity tiers, and maintainer compliments into recurring sprints—making it ideal for growing an active contributor community without managing individual escrow payments for every ticket.

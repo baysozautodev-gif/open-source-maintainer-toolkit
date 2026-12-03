@@ -22,7 +22,7 @@ Whether you are launching your first project or preparing to onboard your reposi
 2. Browse the [`docs/`](./docs) guides for the topic you need.
 3. Copy the relevant template from [`templates/`](./templates) or [`.github/`](./.github) into your own project.
 4. Customize placeholders (organisation name, repository name, labels) to match your project.
-5. Onboard your repository to a Drips Wave Program (see [`docs/drips-wave-points.md`](./docs/drips-wave-points.md)).
+5. Onboard your repository to a Drips Wave Program (see [`docs/drips-wave-points.md`](./docs/drips-wave-points.md) and the [Funding Model Comparison](./docs/drips-wave-points.md#funding-model-comparison)).
 6. Start scoping **good first issues** and welcome contributors.
 
 ---
