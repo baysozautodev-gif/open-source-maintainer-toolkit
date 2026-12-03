@@ -99,3 +99,25 @@ Aim to merge **small documentation PRs within 48 hours**. For larger changes, le
 ## Communication Templates
 
 ### Accepting an Issue
+
+---
+
+## When to Say No
+
+Saying no protects project quality, keeps the roadmap focused, and prevents maintainer burnout. Decline politely and clearly when a contribution or request falls into any of the following categories:
+
+- **Scope creep:** Features or changes that push the project outside its core purpose or bloat maintenance overhead.
+- **Incompatible features:** Proposals that conflict with existing architecture, design principles, or supported workflows.
+- **Hostile contributors:** Demanding, disrespectful, or abusive behavior—escalate and enforce the [Code of Conduct](../CODE_OF_CONDUCT.md) immediately.
+- **Over-commitment:** Promises or deadlines you cannot realistically sustain alongside your current review queue.
+
+### Scripted Decline Responses
+
+**1. Out of Scope / Incompatible Feature**
+> "Thank you for taking the time to propose this! However, this falls outside the core scope and design goals of the project, so we will not be moving forward with it. We appreciate your interest and welcome contributions aligned with our open issues."
+
+**2. Over-Commitment / Capacity Limit**
+> "Thanks for reaching out about this! Our current maintainer bandwidth is fully committed to active milestones, so we cannot take on or review this addition right now. Feel free to revisit this once our current roadmap items are wrapped up."
+
+**3. Hostile or Demanding Behavior**
+> "We welcome constructive feedback, but all interactions in this repository must follow our [Code of Conduct](../CODE_OF_CONDUCT.md). Please keep discussions respectful and collaborative so we can continue working together productively."
